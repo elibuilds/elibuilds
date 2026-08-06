@@ -7,7 +7,7 @@
 Hello! I'm **Prince Elikplim Amuzu**, your *Friendly Neighborhood Developer* based in Accra, Ghana.
 
 - I'm currently working on **Sips - A Hydration Tracker**
-- I'm currently learning **C#**
+- I'm currently learning **C# and RL**
 - I'm looking to collaborate on **Tech For Social Good**
 - Ask me about **anything Marvel🕷**
 - How to reach me: **elik.amuzu@gmail.com**
